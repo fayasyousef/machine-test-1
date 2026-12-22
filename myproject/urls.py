@@ -19,5 +19,7 @@ from django.urls import path
 from django import views
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('add_food,')
+    path('add_food/',views.add_food),
+    path('add_category/',views.add_category),
+
 ]
